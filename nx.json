@@ -218,7 +218,7 @@
     }
   },
   "parallel": 1,
-  "nxCloudId": "68cae3e68a64e3329d3ced1e",
+  "nxCloudId": "6b1174a7bf987e8c40323b9c",
   "analytics": false,
   "plugins": [
     {
@@ -295,5 +295,6 @@
         "testMode": "run"
       }
     }
-  ]
+  ],
+  "nxCloudUrl": "https://staging.nx.app"
 }
